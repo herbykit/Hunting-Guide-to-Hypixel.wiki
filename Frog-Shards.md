@@ -8,7 +8,7 @@ Frogs spawn generally around the central lake where Agatha is sat, usually in th
 
 ## How to Catch
 
-To catch them, hit them or right click them with a Huntaxe and follow them until they get tired, then hit them a few times to get their shard.
+To catch them, hit them or right click them until they get tired, then one more time to get their shard. It usually takes between 4-5 times before any reductions.
 
 ## Shard
 
