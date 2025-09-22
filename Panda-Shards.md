@@ -21,3 +21,4 @@ It maxes out at XX shards.
 
 ## Foraging Expertise - Bambloom
 This shard is created by combining a Panda shard with an Uncommon or higher attribute.
+It maxes out at XX shards.
