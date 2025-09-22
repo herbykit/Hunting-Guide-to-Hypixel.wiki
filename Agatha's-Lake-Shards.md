@@ -1,1 +1,1 @@
-.
+Agatha's Lake contains many different mobs and shards to catch - from mobs to catch normally, to those that can be fished, there are many available.
