@@ -14,3 +14,10 @@ It maxes out at XX shards.
 ### Bambuleaf - Strong Arms
 This shard increases sweep on melee axe swings. 
 It maxes out at XX shards.
+
+## Foraging Wisdom - Pandarai
+This shard is created by combining a Panda shard with a Rare or higher attribute. 
+It maxes out at XX shards. 
+
+## Foraging Expertise - Bambloom
+This shard is created by combining a Panda shard with an Uncommon or higher attribute.
